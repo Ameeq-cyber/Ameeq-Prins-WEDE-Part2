@@ -76,4 +76,4 @@ Version 1.0
 Created website structure
 Added HTML pages
 Added images
-Created GitHub repository
+Created GitHub repository.
